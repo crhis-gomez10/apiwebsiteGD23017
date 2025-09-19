@@ -1,0 +1,137 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-top: 20px;
+}
+
+p {
+  font-size: 1rem;
+  color: #555;
+  margin: 10px 0;
+}
+
+/* Estilo de los botones */
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Estilo de la tabla */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+}
+
+th {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+td {
+  border-bottom: 1px solid #ddd;
+}
+
+#price {
+  cursor: pointer;
+  color: #007BFF;
+  font-weight: bold;
+}
+
+#price:hover {
+  color: #0056b3;
+}
+
+/* Estilo de las imágenes */
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+/* Estilo del listado y filtros */
+#listado {
+  display: none;
+  margin-top: 30px;
+}
+
+#filtroprods {
+  margin-bottom: 20px;
+}
+
+#filtroprods input {
+  margin: 5px;
+}
+
+#filtroprods label {
+  margin-right: 15px;
+  font-size: 1rem;
+}
+
+/* Estilo de los checkboxes */
+input[type="checkbox"] {
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+/* Mostrar productos según categorías seleccionadas */
+input#c1:checked ~ table tbody tr.c1,
+input#c2:checked ~ table tbody tr.c2,
+input#c3:checked ~ table tbody tr.c3,
+input#c4:checked ~ table tbody tr.c4 {
+  display: table-row;
+}
+
+input#c1:not(:checked) ~ table tbody tr.c1,
+input#c2:not(:checked) ~ table tbody tr.c2,
+input#c3:not(:checked) ~ table tbody tr.c3,
+input#c4:not(:checked) ~ table tbody tr.c4 {
+  display: none;
+}
+
+/* Estilo de los productos */
+ol {
+  text-align: left;
+  font-size: 14px;
+  margin-left: 30px;
+  color: #666;
+}
+
+ol li {
+  margin-bottom: 10px;
+}
